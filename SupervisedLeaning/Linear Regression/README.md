@@ -1,4 +1,3 @@
-Here’s the updated README with your note about practicing skills added naturally:
 
 ---
 
@@ -73,4 +72,3 @@ This project is **open-source** and free to use for educational purposes.
 
 ---
 
-If you want, I can make an **even shorter, GitHub-friendly version** with a nice front page, badges, and “Skills Practiced” section highlighted so it looks 
